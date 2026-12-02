@@ -1,0 +1,15 @@
+/* Cores e fonte da página */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            color: #333333;
+            margin: 0;
+        }
+
+        /* Título da página */
+        h1 {
+            background-color: #222222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }

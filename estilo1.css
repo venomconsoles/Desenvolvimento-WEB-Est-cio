@@ -1,0 +1,54 @@
+/* Cores e fonte da página */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            color: #333333;
+            margin: 0;
+        }
+
+        /* Cabeçalho e rodapé */
+        header, footer {
+            background-color: #222222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Menu */
+        nav ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        nav li {
+            margin: 10px;
+        }
+
+        nav a {
+            color: white;
+        }
+
+        /* Partes do conteúdo */
+        section {
+            background-color: white;
+            margin: 20px;
+            padding: 20px;
+        }
+
+        h2 {
+            color: #287a35;
+        }
+
+        /* Campos do formulário */
+        input, textarea {
+            font-family: Arial, sans-serif;
+            padding: 8px;
+            border: 1px solid #cccccc;
+        }
+
+        input[type="submit"] {
+            background-color: #287a35;
+            color: white;
+            padding: 10px;
+            border: none;
+        }
